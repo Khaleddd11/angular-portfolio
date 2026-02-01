@@ -1,0 +1,15 @@
+<section id="contact" class="contact">
+  <div class="container">
+    <h2>Contact</h2>
+    <p class="contact-tagline">{{ tagline() }}</p>
+    <p class="contact-desc">{{ description() }}</p>
+    <div class="contact-info">
+      <a [href]="'mailto:' + email()" class="contact-link">{{ email() }}</a>
+      <div class="social-links">
+        @for (link of socialLinks(); track link.label) {
+          <a [href]="link.href" class="social">{{ link.label }} &#8599;</a>
+        }
+      </div>
+    </div>
+  </div>
+</section>

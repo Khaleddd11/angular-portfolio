@@ -1,0 +1,13 @@
+<section class="hero">
+  <div class="container">
+    <h1>{{ data().name }}</h1>
+    <p class="tagline">{{ data().tagline }}</p>
+    <p class="intro">{{ data().intro }}</p>
+    <p class="description">{{ data().description }}</p>
+    <div class="cta-buttons">
+      @for (btn of data().ctaButtons; track btn.label) {
+        <a [href]="btn.href" class="btn" [class.btn-primary]="btn.primary" [class.btn-secondary]="!btn.primary">{{ btn.label }}</a>
+      }
+    </div>
+  </div>
+</section>

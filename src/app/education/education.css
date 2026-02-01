@@ -1,0 +1,29 @@
+.edu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.edu-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 0.5rem;
+  border-left: 4px solid #000;
+}
+
+.edu-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  color: #000;
+}
+
+.program {
+  font-weight: 600;
+  color: #666;
+  margin: 0.5rem 0;
+}
+
+.status {
+  font-size: 0.9rem;
+  color: #999;
+}

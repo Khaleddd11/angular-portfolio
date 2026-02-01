@@ -1,0 +1,9 @@
+.about {
+  background: #f9f9f9;
+}
+
+.about p {
+  font-size: 1.1rem;
+  color: #666;
+  max-width: 800px;
+}

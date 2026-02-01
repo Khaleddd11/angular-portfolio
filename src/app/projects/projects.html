@@ -1,0 +1,15 @@
+<section id="projects" class="projects">
+  <div class="container">
+    <h2>Selected Projects</h2>
+    <div class="projects-grid">
+      @for (project of projects(); track project.number) {
+        <div class="project-card">
+          <div class="project-number">{{ project.number }}</div>
+          <h3>{{ project.title }}</h3>
+          <p class="project-desc">{{ project.description }}</p>
+          <a [href]="project.linkHref" class="project-link">{{ project.linkText }} &#8594;</a>
+        </div>
+      }
+    </div>
+  </div>
+</section>

@@ -1,0 +1,51 @@
+.contact {
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.contact-tagline {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #000;
+  margin-top: 1rem;
+}
+
+.contact-desc {
+  color: #666;
+  margin: 1rem 0 2rem 0;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.contact-link {
+  font-size: 1.2rem;
+  color: #000;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.contact-link:hover {
+  color: #666;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.social {
+  color: #000;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.social:hover {
+  color: #666;
+}
